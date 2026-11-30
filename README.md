@@ -14,19 +14,9 @@
 
 ## 安装（模块订阅地址）
 
-**GitHub raw 版**：
-
 ```
 https://raw.githubusercontent.com/roamout/workbuddy-surge/main/workbuddy.sgmodule
 ```
-
-**jsDelivr CDN 版（国内网络推荐）**：
-
-```
-https://cdn.jsdelivr.net/gh/roamout/workbuddy-surge@main/workbuddy.cdn.sgmodule
-```
-
-> 两个版本二选一，不要同时装。区别仅在于模块内脚本走 GitHub raw 还是 jsDelivr。
 
 ## 使用步骤
 
@@ -39,8 +29,7 @@ https://cdn.jsdelivr.net/gh/roamout/workbuddy-surge@main/workbuddy.cdn.sgmodule
 
 | 文件 | 作用 |
 | --- | --- |
-| `workbuddy.sgmodule` | 模块（raw 版） |
-| `workbuddy.cdn.sgmodule` | 模块（CDN 版，国内推荐） |
+| `workbuddy.sgmodule` | Surge 模块 |
 | `workbuddy_capture_token.surge.js` | 令牌捕获重写脚本（一次性） |
 | `workbuddy_checkin.surge.js` | 每日签到定时任务脚本 |
 
